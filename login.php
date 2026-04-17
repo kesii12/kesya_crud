@@ -6,8 +6,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST['username'];
     $password = $_POST['password'];
 
-    $quary = mysqli_query($koneksi, "SELECT * FROM tbl_user WHERE username='$username'");
-    $data = mysqli_fetch_assoc($quary);
+    $query = mysqli_query($koneksi, "SELECT * FROM tbl_user WHERE username='$username'");
+    $data = mysqli_fetch_assoc($query);
 
     if($data) {
         if ($password === $data['password']) {

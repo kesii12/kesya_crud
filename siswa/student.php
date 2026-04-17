@@ -50,8 +50,8 @@ if (!isset($_SESSION['fullname'])) {
                 <td><?= $row->kelas ?></td>
                 <td><?= $row->ttl ?></td>
                 <td class="aksi-button">
-                    <a href="edit.php"?nis=<?= $row->nis ?>" class="edit-btn">Edit</a>
-                    <a href="delete.php"?nis=<?= $row->nis ?>" class="delete-btn"
+                    <a href="edit.php?nis=<?= $row->nis ?>" class="edit-btn">Edit</a>
+                    <a href="delete.php?nis=<?= $row->nis ?>" class="delete-btn"
                         onclick="return confirm('apakah yakin data di hapus?')">Delete</a>
                 </td>
             </tr>

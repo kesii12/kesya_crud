@@ -26,7 +26,7 @@ if(!isset($_SESSION['username'])) {
 
         <label for="jk">Jenis Kelamin:</label>
         <select name="jk" id="jk">
-            <option value="Laki-Laki">Laki-Laki</option>
+            <option value="Laki-laki">Laki-Laki</option>
             <option value="Perempuan">Perempuan</option>
         </select>
         <br>
@@ -36,10 +36,10 @@ if(!isset($_SESSION['username'])) {
         <br>
 
         <label for="ttl">Tanggal Lahir:</label>
-        <input type="text" name="ttl" id="ttl" placeholder="Masukan Tanggal Lahir" required>
+        <input type="date" name="ttl" id="ttl" placeholder="Masukan Tanggal Lahir" required>
         <br>
 
-        <input type="submit" value="tambah-siswa">
+        <input type="submit" value="Tambah Siswa">
         <br><br>
         <a href="student.php" class="aksi-button">Kembali</a>
     </form>
